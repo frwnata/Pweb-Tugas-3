@@ -88,6 +88,6 @@ class Fakultas extends CI_Controller {
         } else {
             $this->session->set_flashdata('swal', ['icon' => 'warning', 'title' => 'Gagal!', 'text' => 'Data tidak ditemukan.']);
         }
-        redirect('fakultas');
+        redirect('fakultas'); 
     }
 }
